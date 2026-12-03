@@ -2,26 +2,24 @@ import { useTranslation } from "react-i18next"
 import { MdOutlineEmail } from "react-icons/md"
 import { CiPhone } from "react-icons/ci"
 import { IoLocationOutline } from "react-icons/io5"
-import { Button } from "./ui/button"
 import { FiSend } from "react-icons/fi"
+import { TbLoader2 } from "react-icons/tb"
 import { useForm, type SubmitHandler } from "react-hook-form"
 import { z } from "zod"
 import { zodResolver } from "@hookform/resolvers/zod"
 import emailjs from "emailjs-com"
 import { useState } from "react"
 import { cn } from "@/lib/utils"
-import { TbLoader2 } from "react-icons/tb"
 import Inter from "./Inter"
-import AOS from "aos"
-import "aos/dist/aos.css"
-import { useEffect } from "react"
+import Spotlight from "./Spotlight"
+
+const inputClass =
+  "w-full rounded-xl border border-slate-200 bg-slate-50/70 px-4 py-3 text-slate-900 outline-none transition-all duration-200 placeholder:text-slate-400 focus:border-indigo-400 focus:bg-white focus:ring-4 focus:ring-indigo-500/15 aria-invalid:border-red-300 aria-invalid:focus:ring-red-500/15"
+
 export default function Contact() {
-  useEffect(() => {
-    AOS.init({ duration: 800 })
-  }, [])
   const { t } = useTranslation()
   const [successMessage, setSuccessMessage] = useState("")
-  const [isSuccess, setIsSuccess] = useState(Boolean)
+  const [isSuccess, setIsSuccess] = useState(false)
   const [loading, setLoading] = useState(false)
 
   const formSchema = z.object({
@@ -40,6 +38,7 @@ export default function Contact() {
   } = useForm<FormData>({
     resolver: zodResolver(formSchema),
   })
+
   const onSubmit: SubmitHandler<FormData> = (data) => {
     setLoading(true)
     emailjs
@@ -62,7 +61,6 @@ export default function Contact() {
         },
         () => {
           setIsSuccess(false)
-
           setSuccessMessage(t("Failed to send  Please try again later"))
         },
       )
@@ -70,115 +68,162 @@ export default function Contact() {
         setLoading(false)
       })
   }
+
+  const info = [
+    {
+      icon: MdOutlineEmail,
+      title: t("Email"),
+      value: "mohammedamizyed2006@gmail.com",
+      href: "mailto:mohammedamizyed2006@gmail.com",
+    },
+    {
+      icon: CiPhone,
+      title: t("Phone"),
+      value: "+972599634192",
+      href: "tel:+972599634192",
+    },
+    {
+      icon: IoLocationOutline,
+      title: t("Location"),
+      value: t("Available for Remote Work"),
+    },
+  ]
+
   return (
-    <div className="container mx-auto py-16">
+    <div className="container max-w-5xl py-20">
       <Inter
         title={t("Let Work Together")}
         description={t(
           `Lets build beautiful fast and intuitive web interfaces together powered by modern front-end technologies`,
         )}
       />
-      <div className=" flex  flex-col sm:flex-row  justify-center items-stretch max-w-[850px] m-auto   gap-10">
-        <div data-aos="fade-up" className=" flex-1/2 ">
-          <div className="flex  items-center gap-3  bg-white dark:bg-gray-800 rounded-xl shadow-md border border-gray-200 dark:border-gray-700 p-6 hover:shadow-lg transition duration-200">
-            <MdOutlineEmail className="text-2xl" />
 
-            <div>
-              <h3 className="font-semibold">{t("Email")}</h3>
-              <h4 className="text-gray-500">mohammedamizyed2006@gmail.com</h4>
-            </div>
-          </div>
-          <div className="flex  items-center gap-3 my-5 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-gray-200 dark:border-gray-700 p-6 hover:shadow-lg transition">
-            <CiPhone className="text-2xl" />
-
-            <div>
-              <h3 className="font-semibold">{t("Phone")}</h3>
-              <h4 className="text-gray-500">+972599634192</h4>
-            </div>
-          </div>
-          <div className="flex  items-center gap-3 mt-5 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-gray-200 dark:border-gray-700 p-6 hover:shadow-lg transition">
-            <IoLocationOutline className="text-2xl" />
-
-            <div>
-              <h3 className="font-semibold">{t("Location")}</h3>
-              <h4 className="text-gray-500">
-                {t("Available for Remote Work")}
-              </h4>
-            </div>
-          </div>
+      <div className="grid gap-8 md:grid-cols-5">
+        {/* Contact info */}
+        <div className="flex flex-col gap-5 md:col-span-2">
+          {info.map(({ icon: Icon, title, value, href }, i) => {
+            const content = (
+              <Spotlight className="group flex items-center gap-4 rounded-2xl border border-slate-200/80 bg-white/80 p-5 shadow-sm backdrop-blur transition-all duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl hover:shadow-indigo-500/10">
+                <span className="bg-brand grid size-12 shrink-0 place-items-center rounded-xl text-2xl text-white shadow-md shadow-indigo-500/25 transition-transform duration-300 group-hover:scale-110 group-hover:-rotate-6">
+                  <Icon />
+                </span>
+                <div className="min-w-0">
+                  <h3 className="font-semibold text-slate-900">{title}</h3>
+                  <p className="truncate text-sm text-slate-500" dir="ltr">
+                    {value}
+                  </p>
+                </div>
+              </Spotlight>
+            )
+            return (
+              <div key={title} data-aos="fade-up" data-aos-delay={i * 100}>
+                {href ? <a href={href}>{content}</a> : content}
+              </div>
+            )
+          })}
         </div>
-        <div
-          data-aos="fade-up"
-          className="flex-1/2 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-gray-200 dark:border-gray-700 p-6 hover:shadow-lg transition duration-200"
-        >
-          <div className="flex  items-center gap-3 ">
-            <div>
-              <h3 className="text-gray-500 pb-3">{t("Send a Message")}</h3>
-              <form onSubmit={handleSubmit(onSubmit)}>
-                <div className="flex gap-2">
+
+        {/* Form */}
+        <div data-aos="fade-up" data-aos-delay="150" className="md:col-span-3">
+          <Spotlight className="h-full rounded-2xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur sm:p-8">
+            <h3 className="mb-5 text-xl font-semibold text-slate-900">
+              {t("Send a Message")}
+            </h3>
+            <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-4" noValidate>
+              <div className="grid gap-4 sm:grid-cols-2">
+                <div>
                   <input
                     {...register("name")}
-                    className="p-2 w-full rounded-[5px] bg-[#f3f3f5] my-2"
+                    className={inputClass}
                     placeholder={t("your name")}
+                    aria-label={t("your name")}
+                    aria-invalid={!!errors.name}
                     type="text"
                   />
+                  {errors.name && (
+                    <span className="mt-1 block text-sm text-red-500">
+                      {errors.name.message}
+                    </span>
+                  )}
+                </div>
+                <div>
                   <input
                     {...register("email")}
-                    className="p-2 w-full rounded-[5px] bg-[#f3f3f5] my-2"
-                    type="text"
+                    className={inputClass}
                     placeholder={t("Your email")}
+                    aria-label={t("Your email")}
+                    aria-invalid={!!errors.email}
+                    type="email"
                   />
+                  {errors.email && (
+                    <span className="mt-1 block text-sm text-red-500">
+                      {errors.email.message}
+                    </span>
+                  )}
                 </div>
-                {(errors.name || errors.email) && (
-                  <span className="text-red-500 text-sm">
-                    {errors.name ? errors.name.message : errors.email?.message}
-                  </span>
-                )}
+              </div>
+
+              <div>
                 <input
                   {...register("subject")}
-                  className="p-2 w-full rounded-[5px] bg-[#f3f3f5] my-2"
-                  type="text"
+                  className={inputClass}
                   placeholder={t("subject")}
+                  aria-label={t("subject")}
+                  aria-invalid={!!errors.subject}
+                  type="text"
                 />
                 {errors.subject && (
-                  <span className="text-red-500 text-sm">
+                  <span className="mt-1 block text-sm text-red-500">
                     {errors.subject.message}
                   </span>
                 )}
+              </div>
+
+              <div>
                 <textarea
                   {...register("message")}
-                  className="p-2 w-full rounded-[5px] bg-[#f3f3f5] mt-2 h-[60px]"
+                  className={cn(inputClass, "min-h-32 resize-y")}
                   placeholder={t("your message")}
+                  aria-label={t("your message")}
+                  aria-invalid={!!errors.message}
                 />
                 {errors.message && (
-                  <span className="block mb-2 text-red-500 text-sm">
+                  <span className="mt-1 block text-sm text-red-500">
                     {errors.message.message}
                   </span>
                 )}
-                <Button
-                  disabled={loading}
-                  className="w-full cursor-pointer py-4"
-                >
-                  {loading ? (
-                    <TbLoader2 className="animate-spin " />
-                  ) : (
-                    <div className="flex justify-center items-center gap-1">
-                      <FiSend />
-                      {t("send message")}
-                    </div>
-                  )}
-                </Button>
+              </div>
+
+              <button
+                type="submit"
+                disabled={loading}
+                className="bg-brand shine group flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl px-6 py-3.5 font-semibold text-white shadow-lg shadow-indigo-500/30 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-indigo-500/40 disabled:pointer-events-none disabled:opacity-70"
+              >
+                {loading ? (
+                  <TbLoader2 className="size-5 animate-spin" />
+                ) : (
+                  <>
+                    <FiSend className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1 rtl:-scale-x-100" />
+                    {t("send message")}
+                  </>
+                )}
+              </button>
+
+              {successMessage && (
                 <div
+                  role="status"
                   className={cn(
-                    "font-semibold  text-center mt-2",
-                    isSuccess ? "text-green-500" : "text-red-500",
+                    "rounded-xl px-4 py-3 text-center text-sm font-medium",
+                    isSuccess
+                      ? "bg-emerald-50 text-emerald-700"
+                      : "bg-red-50 text-red-600",
                   )}
                 >
                   {successMessage}
                 </div>
-              </form>
-            </div>
-          </div>
+              )}
+            </form>
+          </Spotlight>
         </div>
       </div>
     </div>

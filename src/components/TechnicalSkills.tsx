@@ -36,21 +36,21 @@ import {
   FaFileCode,
   FaCloud,
   FaEnvira,
+  FaLanguage,
+  FaPaintBrush,
+  FaPlug,
+  FaRocket,
 } from "react-icons/fa"
-import AOS from "aos"
-import "aos/dist/aos.css"
-import { useEffect } from "react"
+import { SiMui } from "react-icons/si"
 import { TbBrandReact } from "react-icons/tb"
 import Inter from "./Inter"
+import Spotlight from "./Spotlight"
 export default function TechnicalSkills() {
-  useEffect(() => {
-    AOS.init({ duration: 800 })
-  }, [])
-
   const { t } = useTranslation()
   const skillsData = [
     {
       title: t("Core Languages"),
+      icon: <FaCode />,
       skills: [
         {
           name: "TypeScript",
@@ -64,6 +64,7 @@ export default function TechnicalSkills() {
 
     {
       title: t("React Tools  Libraries"),
+      icon: <FaReact />,
       skills: [
         { name: "React.js", icon: <FaReact className="text-blue-400" /> },
         {
@@ -86,6 +87,7 @@ export default function TechnicalSkills() {
 
     {
       title: t("Styling  UI"),
+      icon: <FaPaintBrush />,
       skills: [
         {
           name: "Tailwind CSS",
@@ -93,7 +95,7 @@ export default function TechnicalSkills() {
         },
         {
           name: "Material UI",
-          icon: "",
+          icon: <SiMui className="text-blue-500" />,
         },
         {
           name: "shadcn/ui",
@@ -110,6 +112,7 @@ export default function TechnicalSkills() {
 
     {
       title: t("API DevelopmentTesting"),
+      icon: <FaPlug />,
       skills: [
         { name: "Postman", icon: <SiPostman className="text-orange-600" /> },
         { name: "RESTful APIs", icon: <FaGlobe className="text-blue-600" /> },
@@ -131,6 +134,7 @@ export default function TechnicalSkills() {
 
     {
       title: t("Development  Deployment"),
+      icon: <FaRocket />,
       skills: [
         { name: "Vite", icon: <SiVite className="text-purple-500" /> },
         { name: "npm", icon: <FaNpm className="text-red-500" /> },
@@ -150,14 +154,15 @@ export default function TechnicalSkills() {
     },
 
     {
-      title: t("i18n & Utilities"),
+      title: t("i18n  Utilities"),
+      icon: <FaLanguage />,
       skills: [
-        { name: "i18n", icon: "" },
+        { name: "i18n", icon: <FaGlobe className="text-sky-600" /> },
         {
           name: "react-i18next",
-          icon: "",
+          icon: <FaLanguage className="text-teal-600" />,
         },
-        { name: "Translation", icon: <span className="text-2xl">🌐</span> },
+        { name: "Translation", icon: <FaLanguage className="text-indigo-500" /> },
         {
           name: "Environment Variables",
           icon: <FaEnvira className="text-gray-600" />,
@@ -170,37 +175,39 @@ export default function TechnicalSkills() {
     },
   ]
   return (
-    <div className="container mt-10 ">
+    <div className="container max-w-6xl py-20">
       <Inter
         title={t("Technical Skills")}
         description={t(
           "Comprehensive expertise across modern front-end development",
         )}
       />
-      <div className="my-10 flex justify-center flex-wrap items-stretch gap-5">
-        {skillsData.map((item) => {
-          return (
-            <div
-              data-aos="fade-up"
-              className="lg:basis-[30%] basis-[100%] bg-white dark:bg-gray-800 rounded-lg shadow-lg p-6 border border-gray-200 dark:border-gray-700 hover:shadow-xl transition-shadow"
-            >
-              <h3 className="text-xl font-bold mb-4 text-gray-800 dark:text-white border-b pb-2">
-                {item.title}
-              </h3>
-              <div className="grid grid-cols-2 gap-3">
-                {item.skills.map((skill, index) => (
-                  <div
-                    key={index}
-                    className="flex items-center gap-2 text-gray-700 dark:text-gray-300"
+      <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {skillsData.map((item, i) => (
+          <div key={item.title} data-aos="fade-up" data-aos-delay={(i % 3) * 100}>
+            <Spotlight className="group h-full rounded-2xl border border-slate-200/80 bg-white/80 p-6 shadow-sm backdrop-blur transition-all duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-xl hover:shadow-indigo-500/10">
+              <div className="mb-5 flex items-center gap-3">
+                <span className="bg-brand grid size-11 place-items-center rounded-xl text-lg text-white shadow-md shadow-indigo-500/25 transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6">
+                  {item.icon}
+                </span>
+                <h3 className="text-lg font-semibold text-slate-900">
+                  {item.title}
+                </h3>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {item.skills.map((skill) => (
+                  <span
+                    key={skill.name}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-sm text-slate-700 transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-200 hover:bg-indigo-50 hover:text-indigo-700"
                   >
                     {skill.icon}
-                    <span className="text-sm">{skill.name}</span>
-                  </div>
+                    {skill.name}
+                  </span>
                 ))}
               </div>
-            </div>
-          )
-        })}
+            </Spotlight>
+          </div>
+        ))}
       </div>
     </div>
   )

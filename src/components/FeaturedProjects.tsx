@@ -12,20 +12,14 @@ import {
 } from "react-icons/fa"
 import project from "../assets/project1.png"
 import project2 from "../assets/movies.png"
-import project3 from "../assets//shope.png"
+import project3 from "../assets/shope.png"
 
 import { CiFilter } from "react-icons/ci"
 import { useTranslation } from "react-i18next"
 import Inter from "./Inter"
-import AOS from "aos"
-import "aos/dist/aos.css"
-import { useEffect } from "react"
 import ProjectCard from "./ProjectCards"
 export default function FeaturedProjects() {
   const { t } = useTranslation()
-  useEffect(() => {
-    AOS.init({ duration: 800 })
-  }, [])
   const projects = [
     {
       title: "Clothing E-Commerce Platform",
@@ -75,7 +69,7 @@ export default function FeaturedProjects() {
   ]
 
   return (
-    <div className="container mx-auto py-16">
+    <div className="container max-w-6xl py-20">
       <Inter
         title={t("Featured Projects")}
         description={t("Featured Projects descrabtion")}

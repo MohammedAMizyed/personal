@@ -69,5 +69,9 @@
   "The message was sent successfully": "The message was sent successfully",
   "Failed to send  Please try again later": "Failed to send ❌ Please try again later",
   "All rights reserved": "All rights reserved",
-  "the Message": "The message shouldn't be empty.\t"
+  "the Message": "The message shouldn't be empty.\t",
+  "code": "Code",
+  "demo": "Live Demo",
+  "Back to top": "Back to top",
+  "Open menu": "Open menu"
 }

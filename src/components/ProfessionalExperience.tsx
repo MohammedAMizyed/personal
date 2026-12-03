@@ -12,15 +12,9 @@ import {
   FaImages,
 } from "react-icons/fa"
 import Inter from "./Inter"
-import AOS from "aos"
-import "aos/dist/aos.css"
-import { useEffect } from "react"
 import ExperienceCard from "./ExperienceCard"
 export default function ProfessionalExperience() {
   const { t } = useTranslation()
-  useEffect(() => {
-    AOS.init({ duration: 800 })
-  }, [])
   const data = [
     {
       title: "Frontend Developer",
@@ -72,7 +66,7 @@ export default function ProfessionalExperience() {
   ]
 
   return (
-    <div className="container mt-16 max-w-[900px]">
+    <div className="container max-w-4xl py-20">
       <Inter
         title={t("Professional Experience")}
         description={t(

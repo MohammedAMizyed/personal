@@ -68,5 +68,9 @@
   "The message was sent successfully": "تم إرسال الرسالة بنجاح ",
   "Failed to send  Please try again later": "فشل الإرسال ❌ يرجى المحاولة مرة أخرى لاحقًا",
   "All rights reserved": "جميع الحقوق محفوظة",
-  "the Message": "لا ينبغي أن تكون الرسالة فارغة."
+  "the Message": "لا ينبغي أن تكون الرسالة فارغة.",
+  "code": "الكود",
+  "demo": "عرض مباشر",
+  "Back to top": "العودة للأعلى",
+  "Open menu": "فتح القائمة"
 }
