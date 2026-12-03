@@ -43,7 +43,7 @@ export default function Contact() {
     setLoading(true)
     emailjs
       .send(
-        "service_zwy875n",
+        "service_4w3abiv",
         "template_zgs5a7r",
         {
           from_name: data.name,
@@ -129,7 +129,11 @@ export default function Contact() {
             <h3 className="mb-5 text-xl font-semibold text-slate-900">
               {t("Send a Message")}
             </h3>
-            <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-4" noValidate>
+            <form
+              onSubmit={handleSubmit(onSubmit)}
+              className="flex flex-col gap-4"
+              noValidate
+            >
               <div className="grid gap-4 sm:grid-cols-2">
                 <div>
                   <input
