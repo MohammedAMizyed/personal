@@ -1,0 +1,263 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - generic [ref=f1e5]:
+      - button "M Mohammed.dev" [ref=f1e6] [cursor=pointer]:
+        - generic [ref=f1e7]: M
+        - generic [ref=f1e8]: Mohammed.dev
+      - navigation [ref=f1e9]:
+        - button "الرئيسية" [ref=f1e10] [cursor=pointer]
+        - button "مهارات" [ref=f1e12] [cursor=pointer]
+        - button "خبرة" [ref=f1e13] [cursor=pointer]
+        - button "المشاريع" [ref=f1e14] [cursor=pointer]
+        - button "اتصال" [ref=f1e15] [cursor=pointer]
+      - button "التبديل إلى English" [ref=f1e17] [cursor=pointer]: EN
+  - main [ref=f1e20]:
+    - generic [ref=f1e23]:
+      - generic [ref=f1e24]:
+        - generic [ref=f1e25]: متاحة للعمل
+        - heading "مرحبا، أنا Mohammed Developer" [level=1] [ref=f1e29]:
+          - text: مرحبا، أنا
+          - generic [ref=f1e30]: Mohammed Developer
+        - paragraph [ref=f1e31]: مهندس برمجيات يصوغ التجارب الرقمية الحديثة.
+        - paragraph [ref=f1e32]: متخصصة في الحديث front-end development وإنشاء واجهات مستخدم سريعة الاستجابة
+        - generic [ref=f1e33]:
+          - button "عرض عملي" [ref=f1e34] [cursor=pointer]
+          - link "اتصل بي" [ref=f1e37] [cursor=pointer]:
+            - /url: https://wa.me/972599634192
+        - generic [ref=f1e41]:
+          - link "GitHub" [ref=f1e42] [cursor=pointer]:
+            - /url: https://github.com/MohammedAMizyed
+          - link "Facebook" [ref=f1e45] [cursor=pointer]:
+            - /url: https://www.facebook.com/MohammedAMizyed1
+          - link "WhatsApp" [ref=f1e48] [cursor=pointer]:
+            - /url: https://wa.me/972599634192
+          - link "Email" [ref=f1e51] [cursor=pointer]:
+            - /url: https://mail.google.com/mail/?view=cm&to=mohammedamizyed2006@gmail.com
+      - generic [ref=f1e57]:
+        - img "Mohammed Mizyed" [ref=f1e61]
+        - generic [ref=f1e62]: React
+        - generic [ref=f1e65]: TypeScript
+        - generic [ref=f1e68]: Tailwind
+    - generic [ref=f1e72]:
+      - generic [ref=f1e73]:
+        - heading "المهارات الفنية" [level=2] [ref=f1e74]
+        - paragraph [ref=f1e76]: خبرة شاملة في تقنيات تطوير الواجهات الأمامية الحديثة مع التركيز على بناء تطبيقات ويب متجاوبة، قابلة للتوسع، وعالية الأداء.
+      - generic [ref=f1e77]:
+        - generic [ref=f1e79]:
+          - heading "اللغات الأساسية" [level=3] [ref=f1e84]
+          - generic [ref=f1e85]:
+            - generic [ref=f1e86]: TypeScript
+            - generic [ref=f1e89]: JavaScript
+            - generic [ref=f1e92]: HTML5
+            - generic [ref=f1e95]: CSS3
+        - generic [ref=f1e99]:
+          - heading "تقنيات وأدوات React" [level=3] [ref=f1e104]
+          - generic [ref=f1e105]:
+            - generic [ref=f1e106]: React.js
+            - generic [ref=f1e109]: React Query
+            - generic [ref=f1e112]: React Hook Form
+            - generic [ref=f1e115]: React Router
+            - generic [ref=f1e118]: Zustand
+            - generic [ref=f1e127]: Zod
+            - generic [ref=f1e130]: React Icons
+        - generic [ref=f1e134]:
+          - heading "التصميم" [level=3] [ref=f1e139]
+          - generic [ref=f1e140]:
+            - generic [ref=f1e141]: Tailwind CSS
+            - generic [ref=f1e144]: Material UI
+            - generic [ref=f1e147]: shadcn/ui
+            - generic [ref=f1e150]: Framer Motion
+            - generic [ref=f1e153]: CSS Modules
+            - generic [ref=f1e156]: cn utility
+        - generic [ref=f1e160]:
+          - heading "تطوير واجهة برمجة التطبيقات" [level=3] [ref=f1e165]
+          - generic [ref=f1e166]:
+            - generic [ref=f1e167]: Postman
+            - generic [ref=f1e170]: RESTful APIs
+            - generic [ref=f1e173]: Axios
+            - generic [ref=f1e176]: Fetch API
+            - generic [ref=f1e179]: Query Params
+            - generic [ref=f1e182]: Path Params
+            - generic [ref=f1e185]: Authentication
+            - generic [ref=f1e188]: Authorization
+            - generic [ref=f1e191]: JWT
+            - generic [ref=f1e194]: HTTP Methods
+            - generic [ref=f1e197]: Headers
+            - generic [ref=f1e200]: JSON
+        - generic [ref=f1e204]:
+          - heading "تطوير" [level=3] [ref=f1e209]
+          - generic [ref=f1e210]:
+            - generic [ref=f1e211]: Vite
+            - generic [ref=f1e214]: npm
+            - generic [ref=f1e217]: pnpm
+            - generic [ref=f1e220]: Git
+            - generic [ref=f1e223]: GitHub
+            - generic [ref=f1e226]: Netlify
+            - generic [ref=f1e229]: GitHub Pages
+            - generic [ref=f1e232]: Vite Build
+        - generic [ref=f1e236]:
+          - heading "i18n" [level=3] [ref=f1e241]
+          - generic [ref=f1e242]:
+            - generic [ref=f1e243]: i18n
+            - generic [ref=f1e246]: react-i18next
+            - generic [ref=f1e249]: Translation
+            - generic [ref=f1e252]: Environment Variables
+            - generic [ref=f1e255]: Type Safety
+    - generic [ref=f1e259]:
+      - generic [ref=f1e260]:
+        - heading "الخبرة المهنية" [level=2] [ref=f1e261]
+        - paragraph [ref=f1e263]: ركز مطور Front-End على بناء تطبيقات الويب الحديثة باستخدام React ومشاريع العالم الحقيقي
+      - generic [ref=f1e266]:
+        - generic [ref=f1e270]:
+          - generic [ref=f1e271]:
+            - generic [ref=f1e276]:
+              - heading "Frontend Developer" [level=3] [ref=f1e277]
+              - paragraph [ref=f1e278]: واحة زين (E-Commerce Project)
+            - generic [ref=f1e279]:
+              - generic [ref=f1e280]: "2025"
+              - generic [ref=f1e283]: مشروع شخصي
+          - paragraph [ref=f1e286]: صممتُ تطبيقًا للتجارة الإلكترونية قابلًا للتوسع، يتميز بفلترة ديناميكية (حسب الفئة والحجم)، ومصادقة آمنة، وإدارة سلة التسوق والمفضلة، ودعم لغات متعددة. كما صممتُ صفحات منتجات مخصصة مع تحسين معالجة الحالة والأداء.
+          - generic [ref=f1e287]:
+            - generic [ref=f1e288]: React
+            - generic [ref=f1e291]: API
+            - generic [ref=f1e294]: Auth
+            - generic [ref=f1e297]: Authorization
+            - generic [ref=f1e300]: JWT
+        - generic [ref=f1e306]:
+          - generic [ref=f1e307]:
+            - generic [ref=f1e312]:
+              - heading "React Developer" [level=3] [ref=f1e313]
+              - paragraph [ref=f1e314]: Food App Project
+            - generic [ref=f1e315]:
+              - generic [ref=f1e316]: "2025"
+              - generic [ref=f1e319]: مشروع شخصي
+          - paragraph [ref=f1e322]: أنشئ تطبيقًا ديناميكيًا للطعام مع تكامل واجهة برمجة التطبيقات (API)، والتصفية على أساس الفئة، وصفحات الوجبات المخصصة. تم تنفيذ ميزات عربة التسوق والمفضلات من خلال واجهة سريعة الاستجابة وسهلة الاستخدام.
+          - generic [ref=f1e323]:
+            - generic [ref=f1e324]: React
+            - generic [ref=f1e327]: API
+            - generic [ref=f1e330]: Cart
+            - generic [ref=f1e333]: Favorites
+            - generic [ref=f1e336]: Carousel
+        - generic [ref=f1e342]:
+          - generic [ref=f1e343]:
+            - generic [ref=f1e348]:
+              - heading "Frontend Developer" [level=3] [ref=f1e349]
+              - paragraph [ref=f1e350]: Movies App Project
+            - generic [ref=f1e351]:
+              - generic [ref=f1e352]: "2025"
+              - generic [ref=f1e355]: مشروع شخصي
+          - paragraph [ref=f1e358]: تم تطوير تطبيق أفلام مع البحث في الوقت الفعلي وتكامل واجهة برمجة التطبيقات (API) وميزات تفاعل المستخدم بما في ذلك المفضلة وقائمة الرغبات وقائمة المشاهدة، مع التركيز على واجهة المستخدم والأداء النظيفين.
+          - generic [ref=f1e359]:
+            - generic [ref=f1e360]: React
+            - generic [ref=f1e363]: API
+            - generic [ref=f1e366]: Wishlist
+            - generic [ref=f1e369]: Favorites
+            - generic [ref=f1e372]: Watched
+    - generic [ref=f1e376]:
+      - generic [ref=f1e377]:
+        - heading "مشاريع مميزة" [level=2] [ref=f1e378]
+        - paragraph [ref=f1e380]: مجموعة مختارة من المشاريع التي تثبت خبرتي في الواجهة الأمامية التطوير وتكامل واجهة برمجة التطبيقات (API) وبناء الويب التفاعلي التطبيقات.
+      - generic [ref=f1e381]:
+        - generic [ref=f1e383]:
+          - generic [ref=f1e384]:
+            - img "Clothing E-Commerce Platform screenshot" [ref=f1e385]
+            - link [aria-hidden] [ref=f1e387] [cursor=pointer]:
+              - /url: https://mohammed-a-mizyed-cloth-app.netlify.app/
+              - text: عرض مباشر
+          - generic [ref=f1e390]:
+            - heading "Clothing E-Commerce Platform" [level=3] [ref=f1e391]
+            - paragraph [ref=f1e392]: منصة تجارة إلكترونية متكاملة الميزات، مزودة بخاصية التصفية حسب الفئة والحجم، ونظام مصادقة آمن، وإدارة سلة التسوق والمفضلة، ودعم لغات متعددة. لكل منتج صفحة تفاصيل خاصة به بواجهة مستخدم أنيقة ومعالجة مُحسّنة للحالة.
+            - generic [ref=f1e393]:
+              - generic [ref=f1e394]: React
+              - generic [ref=f1e397]: API
+              - generic [ref=f1e400]: Auth
+              - generic [ref=f1e403]: Authorization
+              - generic [ref=f1e406]: JWT
+            - generic [ref=f1e409]:
+              - link "الكود" [ref=f1e410] [cursor=pointer]:
+                - /url: https://github.com/MohammedAMizyed/Clothes_App.git
+              - link "عرض مباشر" [ref=f1e414] [cursor=pointer]:
+                - /url: https://mohammed-a-mizyed-cloth-app.netlify.app/
+        - generic [ref=f1e418]:
+          - generic [ref=f1e419]:
+            - img "Food Application screenshot" [ref=f1e420]
+            - link [aria-hidden] [ref=f1e422] [cursor=pointer]:
+              - /url: https://mohammedamizyed-foodapp.netlify.app/
+              - text: عرض مباشر
+          - generic [ref=f1e425]:
+            - heading "Food Application" [level=3] [ref=f1e426]
+            - paragraph [ref=f1e427]: تطبيق طعام ديناميكي مع تصفية حسب الفئة وصفحات مخصصة للوجبات. تم تنفيذ وظيفة المفضلة وعربة التسوق جنبًا إلى جنب مع مكونات واجهة المستخدم التفاعلية مثل الرف الدائري. ركز على التصميم سريع الاستجابة وتجربة المستخدم السلسة."
+            - generic [ref=f1e428]:
+              - generic [ref=f1e429]: React
+              - generic [ref=f1e432]: API
+              - generic [ref=f1e435]: Cart
+              - generic [ref=f1e438]: Favorites
+              - generic [ref=f1e441]: Carousel
+              - generic [ref=f1e444]: filtering
+            - generic [ref=f1e448]:
+              - link "الكود" [ref=f1e449] [cursor=pointer]:
+                - /url: https://github.com/MohammedAMizyed/Food_App.git
+              - link "عرض مباشر" [ref=f1e453] [cursor=pointer]:
+                - /url: https://mohammedamizyed-foodapp.netlify.app/
+        - generic [ref=f1e457]:
+          - generic [ref=f1e458]:
+            - img "Movies App screenshot" [ref=f1e459]
+            - link [aria-hidden] [ref=f1e461] [cursor=pointer]:
+              - /url: https://mohammed-a-mizyed-moviesrefactor.netlify.app/
+              - text: عرض مباشر
+          - generic [ref=f1e464]:
+            - heading "Movies App" [level=3] [ref=f1e465]
+            - paragraph [ref=f1e466]: تطبيق تفاعلي لتصفح الأفلام مع البحث في الوقت الفعلي وتكامل واجهة برمجة التطبيقات وميزات تخصيص المستخدم مثل قائمة الرغبات والمفضلات وقوائم المشاهدة. الأمثل للأداء وتصميم واجهة المستخدم النظيفة.
+            - generic [ref=f1e467]:
+              - generic [ref=f1e468]: React
+              - generic [ref=f1e471]: API
+              - generic [ref=f1e474]: Wishlist
+              - generic [ref=f1e477]: Favorites
+              - generic [ref=f1e480]: Watched
+            - link "عرض مباشر" [ref=f1e484] [cursor=pointer]:
+              - /url: https://mohammed-a-mizyed-moviesrefactor.netlify.app/
+    - generic [ref=f1e488]:
+      - generic [ref=f1e489]:
+        - heading "دعونا نعمل معا" [level=2] [ref=f1e490]
+        - paragraph [ref=f1e492]: لنقم معًا ببناء واجهات ويب جميلة وسريعة وسهلة الاستخدام، مدعومة بتقنيات الواجهة الأمامية الحديثة.
+      - generic [ref=f1e493]:
+        - generic [ref=f1e494]:
+          - link [ref=f1e496] [cursor=pointer]:
+            - /url: mailto:mohammedamizyed2006@gmail.com
+            - generic [ref=f1e502]:
+              - heading "بريدي إلالكتروني" [level=3] [ref=f1e503]
+              - paragraph [ref=f1e504]: mohammedamizyed2006@gmail.com
+          - link [ref=f1e506] [cursor=pointer]:
+            - /url: tel:+972599634192
+            - generic [ref=f1e512]:
+              - heading "رقمي" [level=3] [ref=f1e513]
+              - paragraph [ref=f1e514]: "+972599634192"
+          - generic [ref=f1e521]:
+            - heading "موقعي" [level=3] [ref=f1e522]
+            - paragraph [ref=f1e523]: متاح للعمل عن بعد
+        - generic [ref=f1e525]:
+          - heading "أرسل رسالة" [level=3] [ref=f1e526]
+          - generic [ref=f1e527]:
+            - generic [ref=f1e528]:
+              - textbox "اسمك" [ref=f1e530]
+              - textbox "البريد الإلكتروني الخاص بك" [ref=f1e532]
+            - textbox "موضوع" [ref=f1e534]
+            - textbox "رسالتك" [ref=f1e536]
+            - button "أرسل رسالة" [ref=f1e537] [cursor=pointer]
+  - contentinfo [ref=f1e541]:
+    - generic [ref=f1e543]:
+      - generic [ref=f1e544]:
+        - generic [ref=f1e545]:
+          - generic [ref=f1e546]: M
+          - generic [ref=f1e547]: Mohammed A. Mizyed
+        - paragraph [ref=f1e548]: Front-End Engineer | React, TypeScript, Tailwind CSS | Building Fast & Interactive Web Interfaces
+      - generic [ref=f1e549]:
+        - link "GitHub" [ref=f1e550] [cursor=pointer]:
+          - /url: https://github.com/MohammedAMizyed
+        - link "Facebook" [ref=f1e553] [cursor=pointer]:
+          - /url: https://www.facebook.com/MohammedAMizyed1
+        - link "WhatsApp" [ref=f1e556] [cursor=pointer]:
+          - /url: https://wa.me/972599634192
+        - link "Email" [ref=f1e559] [cursor=pointer]:
+          - /url: https://mail.google.com/mail/?view=cm&to=mohammedamizyed2006@gmail.com
+    - generic [ref=f1e564]: © 2026 Mohammed A. Mizyed. جميع الحقوق محفوظة.

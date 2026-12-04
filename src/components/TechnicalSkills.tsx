@@ -11,6 +11,7 @@ import {
 
 import {
   SiTypescript,
+  SiNextdotjs,
   SiTailwindcss,
   SiVite,
   SiReacthookform,
@@ -67,6 +68,10 @@ export default function TechnicalSkills() {
       icon: <FaReact />,
       skills: [
         { name: "React.js", icon: <FaReact className="text-blue-400" /> },
+        {
+          name: "Next.js",
+          icon: <SiNextdotjs className="text-black dark:text-white" />,
+        },
         {
           name: "React Query",
           icon: <SiReactquery className="text-red-500" />,

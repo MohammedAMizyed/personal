@@ -73,5 +73,52 @@
   "code": "Code",
   "demo": "Live Demo",
   "Back to top": "Back to top",
-  "Open menu": "Open menu"
+  "Open menu": "Open menu",
+  "Latest work": "Latest work",
+  "Updated": "Updated",
+  "Built with": "Built with",
+  "Previous project": "Previous project",
+  "Next project": "Next project",
+  "projects": {
+    "furniture": {
+      "title": "Furniture Store",
+      "description": "Full-stack furniture e-commerce app built with the Next.js App Router. Includes a shop with search and product galleries, cart and favorites, auth flows (register, login, forgot password) backed by API routes, an admin dashboard to add and update products, and full Arabic/English support with RTL."
+    },
+    "blog": {
+      "title": "Blog Dashboard",
+      "description": "Blogging platform with login, a blogs feed, a news page, and a dashboard to create and delete posts with drag-and-drop image upload. Server state is handled with TanStack Query, and the UI supports Arabic and English."
+    },
+    "fashion": {
+      "title": "Fashion Store",
+      "description": "Fashion storefront with category collections (dresses, tops, shoes, bags), product carousels, new-arrivals and promo sections, and dedicated product pages. Data is fetched from an API with typed responses."
+    },
+    "food": {
+      "title": "Food Application",
+      "description": "Dynamic food app with category-based filtering and dedicated meal pages. Implemented favorites and cart functionality along with interactive UI components like carousels. Focused on responsive design and smooth UX."
+    },
+    "clothes": {
+      "title": "Clothing E-Commerce Platform",
+      "description": "Full-featured e-commerce platform with category & size-based filtering, secure authentication, cart and favorites management, and multi-language support. Each product has a dedicated details page with clean UI and optimized state handling."
+    },
+    "movies": {
+      "title": "Movies App",
+      "description": "Interactive movie browsing application with real-time search, API integration, and user personalization features such as wishlist, favorites, and watched lists. Optimized for performance and clean UI design."
+    }
+  },
+  "experience": {
+    "furniture": {
+      "role": "Next.js Developer",
+      "company": "Furniture Store (E-Commerce Project)",
+      "period": "Sep – Dec 2026",
+      "description": "Designed and built a full-stack furniture e-commerce app with the Next.js App Router, covering the storefront, user accounts and an admin dashboard, with full Arabic and English support.",
+      "tasks": {
+        "t1": "Built the storefront pages (home, shop, product details, cart, favorites, about, contact) with loading skeletons and empty states.",
+        "t2": "Implemented authentication (register, login, logout, forgot password, profile) through Next.js API routes that store the access token in a secure httpOnly cookie.",
+        "t3": "Created an admin dashboard to add and update products, with forms validated by React Hook Form and Zod.",
+        "t4": "Developed shop search with a custom debounce hook, plus category filters, sorting and pagination, all fetched and cached with TanStack Query and Axios.",
+        "t5": "Managed cart and favorites with Zustand stores persisted to localStorage, keeping quantities within available stock.",
+        "t6": "Added Arabic/English localization with next-intl and RTL layout, and built the UI with Mantine, carousels and toast notifications."
+      }
+    }
+  }
 }
